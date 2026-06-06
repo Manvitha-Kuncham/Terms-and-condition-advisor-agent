@@ -1,0 +1,14 @@
+google-adk
+google-genai
+fastapi
+uvicorn
+python-dotenv
+pydantic
+pyyaml
+pypdf
+pdfplumber
+python-docx
+requests
+motor
+pymongo
+python-multipart
